@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ed"/>
+  <path d="M0 0h360v630H0z" fill="#163d59"/>
+  <circle cx="288" cy="112" r="118" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="288" cy="112" r="82" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+  <rect x="68" y="106" width="88" height="88" rx="24" fill="#245c86" stroke="#e8c78f" stroke-width="2"/>
+  <path d="m83 148 29-25 29 25v29h-58z" fill="#fff"/>
+  <path d="M105 177v-20h14v20" fill="#245c86"/>
+  <text x="68" y="268" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" letter-spacing="2">ZERAN</text>
+  <text x="68" y="310" fill="#e8c78f" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600">SENIORENUMZUG</text>
+  <path d="M68 348h214" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+  <text x="68" y="397" fill="#d8e5ed" font-family="Arial, Helvetica, sans-serif" font-size="19">Persönlich in Hamburg</text>
+  <text x="68" y="429" fill="#d8e5ed" font-family="Arial, Helvetica, sans-serif" font-size="19">und Umgebung</text>
+  <circle cx="66" cy="548" r="5" fill="#e8c78f"/>
+  <text x="83" y="555" fill="#d8e5ed" font-family="Arial, Helvetica, sans-serif" font-size="17">Kostenlose Besichtigung</text>
+  <text x="430" y="145" fill="#245c86" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="3">UMZUG &amp; ENTRÜMPELUNG</text>
+  <text x="430" y="245" fill="#1d2b35" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">Mit Herz und</text>
+  <text x="430" y="320" fill="#245c86" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">Verlass umziehen.</text>
+  <text x="430" y="390" fill="#52616a" font-family="Arial, Helvetica, sans-serif" font-size="25">Einfühlsame Unterstützung für Seniorenumzüge,</text>
+  <text x="430" y="429" fill="#52616a" font-family="Arial, Helvetica, sans-serif" font-size="25">Entrümpelungen und Haushaltsauflösungen.</text>
+  <path d="M430 475h650" stroke="#dce3e4" stroke-width="2"/>
+  <text x="430" y="530" fill="#163d59" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Unverbindliches Angebot · Hamburg &amp; Umgebung</text>
+  <text x="430" y="575" fill="#52616a" font-family="Arial, Helvetica, sans-serif" font-size="18">www.seniorenumzuege-nord.de</text>
+</svg>
