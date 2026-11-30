@@ -814,6 +814,10 @@
     }
 
     @media(max-width:560px) {
+        .hero .facts {
+            display: none
+        }
+
         section {
             padding: 54px 0
         }
